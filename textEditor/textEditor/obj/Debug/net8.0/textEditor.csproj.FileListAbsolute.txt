@@ -1,0 +1,14 @@
+C:\C#\textEditor\textEditor\bin\Debug\net8.0\textEditor.exe
+C:\C#\textEditor\textEditor\bin\Debug\net8.0\textEditor.deps.json
+C:\C#\textEditor\textEditor\bin\Debug\net8.0\textEditor.runtimeconfig.json
+C:\C#\textEditor\textEditor\bin\Debug\net8.0\textEditor.dll
+C:\C#\textEditor\textEditor\bin\Debug\net8.0\textEditor.pdb
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\textEditor.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\textEditor.AssemblyInfoInputs.cache
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\textEditor.AssemblyInfo.cs
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\textEditor.csproj.CoreCompileInputs.cache
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\textEditor.dll
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\refint\textEditor.dll
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\textEditor.pdb
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\textEditor.genruntimeconfig.cache
+C:\C#\textEditor\textEditor\obj\Debug\net8.0\ref\textEditor.dll
